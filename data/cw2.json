@@ -8,7 +8,7 @@
   "hunger": 138,
   "mood": 100,
   "clean": 100,
-  "lastUpdated": 1797338839128,
+  "lastUpdated": 1797338843933,
   "lastEventDate": "2026-12-08",
   "equipped": [],
   "trip": null,
@@ -187,8 +187,8 @@
     }
   },
   "resonance": {
-    "date": "2026-12-08",
-    "h_ready": true,
+    "date": "2026-12-15",
+    "h_ready": false,
     "q_ready": true
   }
 }
