@@ -4,11 +4,11 @@
   "createdAt": 1796267306872,
   "bornDate": "2026-12-03",
   "level": 20,
-  "exp": 119,
-  "hunger": 52,
-  "mood": 38,
-  "clean": 35,
-  "lastUpdated": 1797338829533,
+  "exp": 179,
+  "hunger": 138,
+  "mood": 100,
+  "clean": 100,
+  "lastUpdated": 1797338839128,
   "lastEventDate": "2026-12-08",
   "equipped": [],
   "trip": null,
@@ -178,6 +178,11 @@
     "2026-12-08": {
       "fullCare": {
         "亲亲": true
+      }
+    },
+    "2026-12-15": {
+      "feastCount": {
+        "亲亲": 1
       }
     }
   },
