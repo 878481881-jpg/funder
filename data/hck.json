@@ -1,11 +1,17 @@
 {
-  "points": 247.97,
+  "points": 249.97,
   "inventory": {
     "caprice": 1,
     "truth": 1
   },
   "pendingUses": [],
   "history": [
+    {
+      "id": "1797584971756_skjq",
+      "delta": 2,
+      "reason": "发布「青岛市」旅行打卡",
+      "time": 1797584971756
+    },
     {
       "id": "1797584968111_xj96",
       "delta": 3,
@@ -479,15 +485,10 @@
       "delta": -3,
       "reason": "使用补签卡补签早起",
       "time": 1796358902765
-    },
-    {
-      "id": "1796358877724_46v3",
-      "delta": 3,
-      "reason": "连续打卡 3 天里程碑奖励",
-      "time": 1796358877724
     }
   ],
   "rewardKeys": [
+    "travel_post_2026-12-18_哼哼",
     "travel_city_青岛市_哼哼",
     "pet2_care_2026-12-17_哼哼",
     "pet_care_2026-12-17_哼哼",
