@@ -1,11 +1,17 @@
 {
-  "points": 249.97,
+  "points": 254.97,
   "inventory": {
     "caprice": 1,
     "truth": 1
   },
   "pendingUses": [],
   "history": [
+    {
+      "id": "1797584973998_bbcu",
+      "delta": 5,
+      "reason": "首次点亮「山东省」旅行足迹",
+      "time": 1797584973998
+    },
     {
       "id": "1797584971756_skjq",
       "delta": 2,
@@ -479,15 +485,10 @@
       "delta": 2,
       "reason": "每日早起补签",
       "time": 1796358906384
-    },
-    {
-      "id": "1796358902765_i3yo",
-      "delta": -3,
-      "reason": "使用补签卡补签早起",
-      "time": 1796358902765
     }
   ],
   "rewardKeys": [
+    "travel_prov_山东省_哼哼",
     "travel_post_2026-12-18_哼哼",
     "travel_city_青岛市_哼哼",
     "pet2_care_2026-12-17_哼哼",
