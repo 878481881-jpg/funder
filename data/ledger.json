@@ -1,6 +1,17 @@
 {
   "records": [
     {
+      "id": 1797611284329,
+      "type": "expense",
+      "amount": 379,
+      "category": "food",
+      "payer": "亲亲",
+      "date": "2026-12-19",
+      "note": "吃饭饭",
+      "city": "",
+      "createdAt": 1797611284329
+    },
+    {
       "id": 1796572977822,
       "type": "expense",
       "amount": 180,
@@ -650,5 +661,6 @@
       "city": "南昌",
       "createdAt": 1796568119858
     }
-  ]
+  ],
+  "monthlyBudget": 0
 }
