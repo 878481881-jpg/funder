@@ -1,11 +1,17 @@
 {
-  "points": 262.97,
+  "points": 264.97,
   "inventory": {
     "caprice": 1,
     "truth": 1
   },
   "pendingUses": [],
   "history": [
+    {
+      "id": "1797688809868_fzj3",
+      "delta": 2,
+      "reason": "每日早睡打卡",
+      "time": 1797688809868
+    },
     {
       "id": "1797677602551_ybl1",
       "delta": 3,
@@ -479,15 +485,10 @@
       "delta": 6,
       "reason": "每日早睡打卡+大满贯奖励",
       "time": 1796391840071
-    },
-    {
-      "id": "1796383035022_80sv",
-      "delta": 5,
-      "reason": "二宝亲密 10 级里程碑：暖心成长",
-      "time": 1796383035022
     }
   ],
   "rewardKeys": [
+    "qd_2026-12-19_night_哼哼",
     "travel_wish_威海市_哼哼",
     "travel_city_威海市_哼哼",
     "travel_post_2026-12-19_哼哼",
