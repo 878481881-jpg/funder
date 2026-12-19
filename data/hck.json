@@ -1,11 +1,17 @@
 {
-  "points": 256.97,
+  "points": 259.97,
   "inventory": {
     "caprice": 1,
     "truth": 1
   },
   "pendingUses": [],
   "history": [
+    {
+      "id": "1797677600217_sn36",
+      "delta": 3,
+      "reason": "首次点亮「威海市」城市足迹",
+      "time": 1797677600217
+    },
     {
       "id": "1797677597921_t808",
       "delta": 2,
@@ -479,15 +485,10 @@
       "delta": 1,
       "reason": "二宝每日亲密津贴（Lv.10）",
       "time": 1796383027422
-    },
-    {
-      "id": "1796358936249_2202",
-      "delta": 2,
-      "reason": "5分钟内双向想你心有灵犀",
-      "time": 1796358936250
     }
   ],
   "rewardKeys": [
+    "travel_city_威海市_哼哼",
     "travel_post_2026-12-19_哼哼",
     "travel_prov_山东省_哼哼",
     "travel_post_2026-12-18_哼哼",
