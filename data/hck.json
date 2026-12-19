@@ -1,11 +1,17 @@
 {
-  "points": 254.97,
+  "points": 256.97,
   "inventory": {
     "caprice": 1,
     "truth": 1
   },
   "pendingUses": [],
   "history": [
+    {
+      "id": "1797677597921_t808",
+      "delta": 2,
+      "reason": "发布「威海市」旅行打卡",
+      "time": 1797677597921
+    },
     {
       "id": "1797584973998_bbcu",
       "delta": 5,
@@ -479,15 +485,10 @@
       "delta": 2,
       "reason": "5分钟内双向想你心有灵犀",
       "time": 1796358936250
-    },
-    {
-      "id": "1796358906384_heay",
-      "delta": 2,
-      "reason": "每日早起补签",
-      "time": 1796358906384
     }
   ],
   "rewardKeys": [
+    "travel_post_2026-12-19_哼哼",
     "travel_prov_山东省_哼哼",
     "travel_post_2026-12-18_哼哼",
     "travel_city_青岛市_哼哼",
